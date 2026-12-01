@@ -1,19 +1,130 @@
 <!DOCTYPE html>
 <html lang="uk">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#101115">
-    <link rel="stylesheet" href="styles.css">
-    <title>ШІ в навчанні</title>
-    <script src="main.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101115">
+  <meta name="description" content="Як використовувати ШІ для навчання, ставити зрозумілі запитання й зберігати власне мислення.">
+  <link rel="stylesheet" href="styles.css">
+  <title>ШІ в навчанні — NEURO/LINK</title>
+  <script src="main.js" defer></script>
 </head>
 <body>
-    <header id="site-header"></header>
+  <header id="site-header"></header>
 
-    <main>
-    </main>
+  <main class="education-page">
+    <section class="education-hero" aria-labelledby="education-title">
+      <a class="simple-back" href="index.html">← На головну</a>
+      <p class="eyebrow"><span class="status-dot"></span> НАВЧАЙСЯ РОЗУМНО</p>
+      <h1 id="education-title">ШІ за партою: розумний помічник чи загроза для власного мислення?</h1>
+      <p class="education-intro">Одні уникають нейромереж, інші доручають їм усю роботу. Та найкраще — знайти баланс: використовувати ШІ, щоб краще зрозуміти тему, і водночас самостійно думати, перевіряти та вчитися.</p>
+    </section>
 
-    <footer id="site-footer"></footer>
+    <section class="education-section" aria-labelledby="mentor-title">
+      <div class="education-heading">
+        <p class="education-kicker">ПОМІЧНИК, А НЕ ЗАМІНА</p>
+        <h2 id="mentor-title">Як використовувати ШІ в навчанні</h2>
+      </div>
+      <div class="education-grid education-grid-three">
+        <article class="education-card">
+          <span class="education-number">01</span>
+          <h3>Пояснити складне простіше</h3>
+          <p>Попроси пояснити тему з хімії, фізики чи програмування через просту аналогію. Наприклад: «Поясни сортування в C++ на прикладі впорядкування книжок на полиці».</p>
+        </article>
+        <article class="education-card">
+          <span class="education-number">02</span>
+          <h3>Зрозуміти помилку в коді</h3>
+          <p>Замість готового розв’язання запитай, чому виникла помилка і як її знайти. Так ти розберешся в логіці виправлення й зможеш застосувати знання самостійно.</p>
+        </article>
+        <article class="education-card">
+          <span class="education-number">03</span>
+          <h3>Знайти ідею та скласти план</h3>
+          <p>ШІ може запропонувати теми для проєкту, допомогти скласти структуру реферату чи знайти цікавий ракурс для есе. Обери ідею й розвинь її власними словами.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="education-section prompt-guide" aria-labelledby="prompt-guide-title">
+      <div class="education-heading">
+        <p class="education-kicker">ЗАПИТУЙ КОНКРЕТНО</p>
+        <h2 id="prompt-guide-title">Анатомія навчального промпта</h2>
+        <p>Замість короткого «розв’яжи задачу» дай ШІ достатньо контексту. Спробуй формулу з чотирьох кроків:</p>
+      </div>
+      <div class="prompt-steps">
+        <article class="prompt-step">
+          <span>01</span>
+          <div><h3>Роль</h3><p>Ким має бути помічник?</p><q>Уяви, що ти репетитор з математики.</q></div>
+        </article>
+        <article class="prompt-step">
+          <span>02</span>
+          <div><h3>Контекст</h3><p>Що ти вже знаєш і що вивчаєш?</p><q>Я готуюся до контрольної з функцій і плутаюся в аргументах.</q></div>
+        </article>
+        <article class="prompt-step">
+          <span>03</span>
+          <div><h3>Завдання</h3><p>Яка саме допомога потрібна?</p><q>Поясни, як працюють аргументи, простими словами й на прикладі.</q></div>
+        </article>
+        <article class="prompt-step">
+          <span>04</span>
+          <div><h3>Формат</h3><p>Якою має бути відповідь?</p><q>Дай коротке пояснення та один наочний приклад коду.</q></div>
+        </article>
+      </div>
+
+      <div class="prompt-example">
+        <div class="prompt-example-card prompt-example-bad">
+          <p class="education-kicker">ЗАНАДТО ЗАГАЛЬНО</p>
+          <h3>«Напиши код для сортування масиву»</h3>
+          <p>Можна отримати готовий код, але не зрозуміти, як він працює.</p>
+        </div>
+        <div class="prompt-example-card prompt-example-good">
+          <p class="education-kicker">Є РОЛЬ, КОНТЕКСТ І ФОРМАТ</p>
+          <h3>«Ти ментор з C++. Поясни сортування вибором для початківця, розбий пояснення на кроки й наведи короткий приклад коду з коментарями».</h3>
+          <p>Такий запит допомагає розібратися в алгоритмі, а не лише скопіювати результат.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="education-section" aria-labelledby="boundaries-title">
+      <div class="education-heading">
+        <p class="education-kicker">МЕЖА РОЗУМНОГО</p>
+        <h2 id="boundaries-title">Користуйся відповідально</h2>
+      </div>
+      <div class="education-rules">
+        <article class="education-rule rule-yes">
+          <h3><span aria-hidden="true">✓</span> Можна</h3>
+          <p>Просити пояснення, шукати ідеї, перевіряти власний текст на помилки та розбиратися в коді.</p>
+        </article>
+        <article class="education-rule rule-no">
+          <h3><span aria-hidden="true">×</span> Не варто</h3>
+          <p>Здавати згенерований текст як власний або доручати ШІ всю домашню роботу. Перевіряй факти й дотримуйся правил свого навчального закладу.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="education-section" aria-labelledby="risks-study-title">
+      <div class="education-heading">
+        <p class="education-kicker">ЗАЛИШАЙСЯ АВТОРОМ СВОГО НАВЧАННЯ</p>
+        <h2 id="risks-study-title">Що буває, якщо надто покладатися на ШІ</h2>
+      </div>
+      <div class="education-grid education-grid-three">
+        <article class="education-card consequence-card">
+          <span class="education-number">01</span>
+          <h3>Менше практики мислення</h3>
+          <p>Якщо завжди просити готову відповідь, стає менше нагод тренувати аналіз, пошук інформації та самостійне розв’язання задач.</p>
+        </article>
+        <article class="education-card consequence-card">
+          <span class="education-number">02</span>
+          <h3>Відчуття, ніби вже все зрозуміло</h3>
+          <p>Чужий готовий текст може здаватися зрозумілим. Перевір себе: спробуй пояснити тему без підказки або виконати схоже завдання самостійно.</p>
+        </article>
+        <article class="education-card consequence-card">
+          <span class="education-number">03</span>
+          <h3>Менше власного голосу</h3>
+          <p>Якщо постійно використовувати готові формулювання, у роботах може загубитися твій стиль. Бери підказки за основу, а висловлюй думки сам.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
 </body>
 </html>

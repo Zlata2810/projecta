@@ -192,7 +192,7 @@ h1,
   margin: 0 auto 24px;
   padding: 0 5%;
   font-size: clamp(1.7rem, 3vw, 2.3rem);
-  text-align: left;
+  text-align: center;
   scroll-margin-top: 24px;
 }
 
@@ -374,6 +374,69 @@ h1,
   font-size: 0.82rem;
 }
 
+/* Базові поняття під схемою */
+.basics-section {
+  max-width: var(--content-width);
+  margin: 0 auto 72px;
+  padding: 0 5%;
+}
+
+.basics-heading {
+  max-width: 680px;
+  margin: 0 auto 28px;
+  text-align: center;
+}
+
+.basics-heading h2 {
+  margin: 0 0 12px;
+  font-size: clamp(1.7rem, 3vw, 2.3rem);
+  letter-spacing: -0.04em;
+}
+
+.basics-heading > p:last-child {
+  margin: 0;
+  color: var(--muted);
+  font: 1rem/1.6 system-ui, sans-serif;
+}
+
+.basics-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.basics-card {
+  padding: 24px;
+  border: 1px solid color-mix(in srgb, var(--text) 14%, transparent);
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--surface) 72%, transparent);
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.basics-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--accent);
+}
+
+.basics-number {
+  display: inline-block;
+  margin-bottom: 20px;
+  color: var(--accent);
+  font: 700 0.85rem/1 system-ui, sans-serif;
+  letter-spacing: 0.12em;
+}
+
+.basics-card h3 {
+  margin: 0 0 10px;
+  font-size: 1.2rem;
+}
+
+.basics-card p {
+  margin: 0;
+  color: var(--muted);
+  font: 0.98rem/1.65 system-ui, sans-serif;
+}
+
 /* Прості тематичні сторінки */
 .simple-main {
   max-width: 800px;
@@ -455,6 +518,381 @@ h1,
   background: var(--surface-raised);
 }
 
+/* Сторінка «Переваги ШІ» */
+.benefits-hero,
+.benefits-section,
+.benefits-links {
+  max-width: var(--content-width);
+  margin-right: auto;
+  margin-left: auto;
+  padding-right: 5%;
+  padding-left: 5%;
+}
+
+.benefits-hero {
+  padding-top: clamp(42px, 7vw, 76px);
+  padding-bottom: 42px;
+}
+
+.benefits-hero .simple-back {
+  margin-bottom: 28px;
+}
+
+.benefits-hero .eyebrow {
+  justify-content: flex-start;
+}
+
+.benefits-hero h1 {
+  max-width: 900px;
+  margin: 0;
+  font-size: clamp(2.1rem, 5vw, 4rem);
+  line-height: 1.1;
+}
+
+.benefits-intro {
+  max-width: 820px;
+  margin: 22px 0 0;
+  color: var(--muted);
+  font: 1.1rem/1.75 system-ui, sans-serif;
+}
+
+.benefits-section {
+  padding-top: 10px;
+  padding-bottom: 56px;
+}
+
+.benefits-section-heading {
+  margin-bottom: 24px;
+}
+
+.benefits-label,
+.benefit-note {
+  color: var(--accent);
+  font: 700 0.72rem/1.4 system-ui, sans-serif;
+  letter-spacing: 0.1em;
+}
+
+.benefits-label {
+  margin: 0 0 8px;
+}
+
+.benefits-section-heading h2 {
+  margin: 0;
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  letter-spacing: -0.04em;
+}
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.benefit-card {
+  padding: 22px;
+  border: 1px solid color-mix(in srgb, var(--text) 14%, transparent);
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--surface) 72%, transparent);
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.benefit-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--accent);
+}
+
+.benefit-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 22px;
+}
+
+.benefit-icon {
+  display: grid;
+  width: 48px;
+  height: 48px;
+  place-items: center;
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--accent) 16%, transparent);
+  color: var(--accent);
+}
+
+.benefit-icon svg {
+  width: 28px;
+  height: 28px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2;
+}
+
+.benefit-number {
+  color: color-mix(in srgb, var(--text) 55%, transparent);
+  font: 600 0.8rem/1 system-ui, sans-serif;
+  letter-spacing: 0.1em;
+}
+
+.benefit-note {
+  margin: 0 0 8px;
+}
+
+.benefit-card h3 {
+  margin: 0 0 12px;
+  font-size: 1.15rem;
+  line-height: 1.35;
+}
+
+.benefit-card > p:last-child {
+  margin: 0;
+  color: var(--muted);
+  font: 0.95rem/1.65 system-ui, sans-serif;
+}
+
+.benefits-links {
+  padding-bottom: 64px;
+}
+
+/* Сторінка «ШІ в навчанні» */
+.education-page {
+  padding-bottom: 24px;
+}
+
+.education-hero,
+.education-section {
+  max-width: var(--content-width);
+  margin-right: auto;
+  margin-left: auto;
+  padding-right: 5%;
+  padding-left: 5%;
+}
+
+.education-hero {
+  padding-top: clamp(42px, 7vw, 76px);
+  padding-bottom: 52px;
+}
+
+.education-hero .simple-back {
+  margin-bottom: 28px;
+}
+
+.education-hero .eyebrow {
+  justify-content: flex-start;
+}
+
+.education-hero h1 {
+  max-width: 920px;
+  margin: 0;
+  font-size: clamp(2.1rem, 5vw, 4rem);
+  line-height: 1.1;
+}
+
+.education-intro {
+  max-width: 860px;
+  margin: 22px 0 0;
+  color: var(--muted);
+  font: 1.1rem/1.75 system-ui, sans-serif;
+}
+
+.education-section {
+  margin-bottom: 68px;
+}
+
+.education-heading {
+  max-width: 780px;
+  margin-bottom: 26px;
+}
+
+.education-kicker {
+  margin: 0 0 8px;
+  color: var(--accent);
+  font: 700 0.72rem/1.4 system-ui, sans-serif;
+  letter-spacing: 0.1em;
+}
+
+.education-heading h2 {
+  margin: 0 0 12px;
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  letter-spacing: -0.04em;
+}
+
+.education-heading > p:last-child:not(.education-kicker) {
+  margin: 0;
+  color: var(--muted);
+  font: 1rem/1.65 system-ui, sans-serif;
+}
+
+.education-grid {
+  display: grid;
+  gap: 18px;
+}
+
+.education-grid-three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.education-card,
+.prompt-step,
+.prompt-example-card,
+.education-rule {
+  border: 1px solid color-mix(in srgb, var(--text) 12%, transparent);
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--surface) 72%, transparent);
+}
+
+.education-card {
+  padding: 22px;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.education-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent);
+}
+
+.education-number {
+  display: inline-block;
+  margin-bottom: 18px;
+  color: var(--accent);
+  font: 700 0.82rem/1 system-ui, sans-serif;
+  letter-spacing: 0.1em;
+}
+
+.education-card h3,
+.prompt-step h3,
+.prompt-example-card h3,
+.education-rule h3 {
+  margin: 0 0 10px;
+  font-size: 1.15rem;
+  line-height: 1.4;
+}
+
+.education-card p,
+.prompt-step p,
+.prompt-example-card p,
+.education-rule p {
+  margin: 0;
+  color: var(--muted);
+  font: 0.97rem/1.65 system-ui, sans-serif;
+}
+
+.prompt-steps {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.prompt-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 20px;
+}
+
+.prompt-step > span {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  flex: 0 0 38px;
+  place-items: center;
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--accent) 16%, transparent);
+  color: var(--accent);
+  font: 700 0.8rem/1 system-ui, sans-serif;
+}
+
+.prompt-step h3 {
+  margin-bottom: 4px;
+}
+
+.prompt-step q {
+  display: block;
+  margin-top: 10px;
+  color: var(--text);
+  font: 0.9rem/1.55 system-ui, sans-serif;
+}
+
+.prompt-example {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 22px;
+}
+
+.prompt-example-card {
+  padding: 22px;
+}
+
+.prompt-example-card .education-kicker {
+  margin-bottom: 12px;
+}
+
+.prompt-example-bad {
+  background: color-mix(in srgb, var(--accent-strong) 14%, var(--surface));
+}
+
+.prompt-example-good {
+  background: color-mix(in srgb, var(--accent) 14%, var(--surface));
+}
+
+.prompt-example-card h3 {
+  font-size: 1.05rem;
+}
+
+.prompt-example-card > p:last-child {
+  margin-top: 12px;
+}
+
+.education-rules {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.education-rule {
+  padding: 22px;
+}
+
+.education-rule h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.education-rule h3 span {
+  display: grid;
+  width: 30px;
+  height: 30px;
+  place-items: center;
+  border-radius: 50%;
+  background: color-mix(in srgb, currentColor 14%, transparent);
+}
+
+.rule-yes {
+  border-color: color-mix(in srgb, #75c69a 40%, transparent);
+}
+
+.rule-yes h3 {
+  color: #75c69a;
+}
+
+.rule-no {
+  border-color: color-mix(in srgb, #e68b8b 40%, transparent);
+}
+
+.rule-no h3 {
+  color: #e68b8b;
+}
+
+.education-rule p {
+  color: var(--muted);
+}
+
+.consequence-card {
+  background: color-mix(in srgb, var(--surface-raised) 32%, var(--surface));
+}
+
 /* Картки ризиків */
 .cards-container {
   display: grid;
@@ -493,6 +931,7 @@ h1,
   flex-direction: column;
   gap: 8px;
   padding: 20px;
+  text-align: center;
 }
 
 .card-title {
@@ -518,25 +957,26 @@ h1,
 
 .friend-section-heading {
   max-width: 740px;
-  margin-bottom: 24px;
-  text-align: left;
+  margin: 0 auto 24px;
+  text-align: center;
 }
 
 .friend-section-heading .eyebrow {
-  justify-content: flex-start;
+  justify-content: center;
   margin-bottom: 12px;
 }
 
 .friend-section-heading .risk-heading {
   margin: 0 0 12px;
-  text-align: left;
+  text-align: center;
 }
 
 .friend-lead {
   max-width: 680px;
-  margin: 0;
+  margin: 0 auto;
   color: var(--muted);
   font: 1.08rem/1.7 system-ui, sans-serif;
+  text-align: center;
 }
 
 .friend-cards {
@@ -567,6 +1007,7 @@ h1,
 
 .friend-card > div {
   padding: 22px;
+  text-align: center;
 }
 
 .friend-card-number {
@@ -588,10 +1029,11 @@ h1,
 }
 
 .friend-note {
+  position: relative;
   display: flex;
   max-width: 1000px;
-  align-items: flex-start;
-  gap: 16px;
+  align-items: center;
+  justify-content: center;
   margin: 24px auto 0;
   padding: 20px 24px;
   border: 1px solid var(--surface);
@@ -602,12 +1044,15 @@ h1,
 }
 
 .friend-note span {
+  position: absolute;
+  left: 24px;
   color: var(--accent);
   font-size: 1.4rem;
 }
 
 .friend-note p {
   margin: 0;
+  text-align: center;
 }
 
 .friend-note strong {
@@ -773,6 +1218,14 @@ h1,
   .friend-note {
     margin-top: 20px;
   }
+
+  .benefits-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .education-grid-three {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 @media (max-width: 720px) {
@@ -839,6 +1292,21 @@ h1,
 
   .simple-links {
     flex-direction: column;
+  }
+
+  .basics-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .benefits-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .education-grid-three,
+  .prompt-steps,
+  .prompt-example,
+  .education-rules {
+    grid-template-columns: 1fr;
   }
 }
 

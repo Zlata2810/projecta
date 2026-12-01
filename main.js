@@ -2,6 +2,8 @@
 const PAGES = [
   { href: "index.html", label: "Головна" },
   { href: "friend or threat.html", label: "Друг чи загроза" },
+  { href: "challenges.html", label: "Виклики та ризики" },
+  { href: "opportunities.html", label: "Можливості" },
   { href: "advantagesAI.html", label: "Переваги" },
   { href: "education.html", label: "Навчання" },
   { href: "prompt.html", label: "Структура промптів" }
@@ -53,7 +55,7 @@ function renderFooter() {
   target.innerHTML = `
     <div class="footer-inner">
       <p class="footer-title">NEURO<span>/</span>LINK · Штучний інтелект поруч</p>
-      <p class="footer-copy">© ${new Date().getFullYear()} Освітній проєкт про ШІ</p>
+      <p class="footer-copy">© ${new Date().getFullYear()} Навчальний проєкт про можливості та обмеження штучного інтелекту.</p>
     </div>`;
 }
 
