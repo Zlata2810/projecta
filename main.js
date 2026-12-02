@@ -1,12 +1,10 @@
 // Спільні для всіх сторінок елементи: меню та футер.
 const PAGES = [
   { href: "index.html", label: "Головна" },
+  { href: "prompt.html", label: "Структура промптів" },
   { href: "friend or threat.html", label: "Друг чи загроза" },
-  { href: "challenges.html", label: "Виклики та ризики" },
-  { href: "opportunities.html", label: "Можливості" },
-  { href: "advantagesAI.html", label: "Переваги" },
   { href: "education.html", label: "Навчання" },
-  { href: "prompt.html", label: "Структура промптів" }
+  { href: "advantagesAI.html", label: "Переваги" },
 ];
 
 function currentPage() {
