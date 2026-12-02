@@ -354,7 +354,7 @@ h1,
   fill: var(--accent);
 }
 
-#net a:hover circle {
+#net a:hover circle:not(.pink) {
   transform: scale(1.1);
 }
 
@@ -364,7 +364,7 @@ h1,
   text-anchor: middle;
 }
 
-#net a:hover text {
+#net a:hover text:not(.no-hover-highlight) {
   fill: var(--accent);
 }
 

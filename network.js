@@ -55,7 +55,7 @@ function drawNode(point, color, radius) {
     keySplines: "0.42 0 0.58 1; 0.42 0 0.58 1",
   }, circle);
 
-  const label = make("text", { x: point.x, y: point.y + radius + 24 }, link);
+  const label = make("text", { x: point.x, y: point.y + radius + 24, class: color === "pink" ? "no-hover-highlight" : "" }, link);
   point.text.forEach((line, index) => {
     make("tspan", { x: point.x, dy: index === 0 ? 0 : 19 }, label).textContent = line;
   });
