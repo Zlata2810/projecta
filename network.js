@@ -44,16 +44,18 @@ function connect(from, to) {
 function drawNode(point, color, radius) {
   const link = make("a", { href: point.link, "aria-label": point.text.join(" ") });
   const circle = make("circle", { cx: point.x, cy: point.y, r: radius, class: color }, link);
-  make("animate", {
-    attributeName: "r",
-    values: `${radius};${radius + 4};${radius}`,
-    dur: "2.8s",
-    begin: "0s",
-    repeatCount: "indefinite",
-    calcMode: "spline",
-    keyTimes: "0; 0.5; 1",
-    keySplines: "0.42 0 0.58 1; 0.42 0 0.58 1",
-  }, circle);
+  if (color !== "pink") {
+    make("animate", {
+      attributeName: "r",
+      values: `${radius};${radius + 4};${radius}`,
+      dur: "2.8s",
+      begin: "0s",
+      repeatCount: "indefinite",
+      calcMode: "spline",
+      keyTimes: "0; 0.5; 1",
+      keySplines: "0.42 0 0.58 1; 0.42 0 0.58 1",
+    }, circle);
+  }
 
   const label = make("text", { x: point.x, y: point.y + radius + 24, class: color === "pink" ? "no-hover-highlight" : "" }, link);
   point.text.forEach((line, index) => {
